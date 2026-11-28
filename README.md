@@ -1,13 +1,14 @@
 # Hi there, I'm Sakshi Malik 👋
 
-Senior Software Engineer focused on **Full-Stack Development** and **Autonomous AI Agent Systems**. Experienced in building scalable enterprise backends, modern web applications, and LLM guardrail architectures.
+Software Engineer focused on **Full-Stack Development** and **Autonomous AI Agent Systems**. Experienced in building scalable enterprise backends, modern web applications, and LLM guardrail architectures.
 
 ---
 
-### 🚀 What I'm Working On
-- 🔬 **[agent-guardrail-monitor](https://github.com/sakshi-labs/agent-guardrail-monitor)**: Implementation of Weak-to-Strong monitoring for LLM agents (ICLR 2026), built with Python & Gradio.
-- 🤖 **LLM & AI Applications**: Experimenting with Dockerized full-stack AI architectures (`LLamba-AI`).
-- 🌐 **Modern Web Systems**: Enterprise architectures across React, TypeScript, and Java / Spring Boot.
+### 🚀 Featured Projects
+- 🔬 **[agent-guardrail-monitor](https://github.com/sakshi-labs/agent-guardrail-monitor)**: Implementation of Weak-to-Strong monitoring for LLM agents (ICLR 2026), built with Python, Gradio, and SQLite.
+- 🤖 **[LLamba-AI](https://github.com/sakshi-labs/LLamba-AI)**: Full-stack AI assistant architecture built with TypeScript, React, and Docker.
+- 🗣️ **[textToSpeech](https://github.com/sakshi-labs/textToSpeech)**: Text-to-speech web utility with automated CI/CD workflows.
+- 🌐 **[Portfolio](https://github.com/sakshi-labs/Portfolio)**: Personal developer portfolio showcasing projects and experience.
 
 ---
 
